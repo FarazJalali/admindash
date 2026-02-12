@@ -1,0 +1,2 @@
+# admindash
+administrator dash
